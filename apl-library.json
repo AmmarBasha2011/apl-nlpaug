@@ -1,0 +1,20 @@
+{
+  "name": "nlpaug",
+  "package": "nlpaug",
+  "version": "1.0.0",
+  "title": "مكتبة nlpaug — مكتبة nlpaug للغة APL للغة APL",
+  "description": "مكتبة nlpaug للغة APL. كلمات عربية للغة APL تلف حزمة nlpaug.",
+  "entry": "nlpaug_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nlpaug"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nlpaug"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nlpaug"
+}
