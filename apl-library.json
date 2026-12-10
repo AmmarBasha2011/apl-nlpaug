@@ -3,7 +3,7 @@
  "package": "nlpaug",
  "version": "1.0.0",
  "title": "مكتبة nlpaug للغة APL",
- "description": "مكتبة nlpaug للغة APL. كلمات عربية للغة APL تلف حزمة nlpaug.",
+ "description": "توسيع بيانات النصوص والصوت بأسماء عربية: التعديلات على الحروف والكلمات.",
  "entry": "nlpaug_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
